@@ -26,3 +26,23 @@ North has the most current smokers, while Central has the highest share. North c
 The comparison charts show the share of each smoking status within a group. Clear the smoking status slicer to keep all statuses in the denominator. Selecting only one status makes its visible share 100%. The time chart and detail tables retain counts to show sample size. The exposure chart averages the existing exposure field among current smokers.
 
 Run `python check_rates.py` in this folder to reproduce the card and regional figures directly from the CSV. The report uses visual filters and percentage charts, leaving the original embedded model intact. Check the two pages in Power BI Desktop before publishing.
+
+## Does the comparison change by gender or age?
+
+I divided the number of current smokers by all patients in each group. The Overview page uses the report's existing Age Group field and a separate gender chart. For the age check below I grouped the CSV ages explicitly in `check_rates.py`. These bands are independent of the report's built-in labels.
+
+| Group | Current smokers | Patients | Current share |
+|---|---:|---:|---:|
+| Female | 1,445 | 4,769 | 30.30% |
+| Male | 1,524 | 5,042 | 30.23% |
+| Other | 46 | 189 | 24.34% |
+| 18–29 | 508 | 1,774 | 28.64% |
+| 30–39 | 475 | 1,525 | 31.15% |
+| 40–49 | 433 | 1,468 | 29.50% |
+| 50–59 | 475 | 1,499 | 31.69% |
+| 60–69 | 449 | 1,446 | 31.05% |
+| 70–85 | 675 | 2,288 | 29.50% |
+
+There were 79 more male current smokers, but the two rates differ by only 0.07 percentage points. I would offer similar outreach to both groups. The Other group is much smaller, so a few patients can change its rate noticeably.
+
+Ages 70–85 had the most current smokers, while ages 50–59 had the highest rate. I would plan for more appointments in the older group and check whether the 50–59 group is being reached. The two sets of rows describe the same patients and should be read separately.

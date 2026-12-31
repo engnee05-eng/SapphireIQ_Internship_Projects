@@ -16,7 +16,7 @@ The dashboard includes every status. Using the full amount as completed sales wo
 
 ## How I checked the result
 
-On **Pivots**, the Order status and Payment method slicers filter both tables on that sheet. Select Delivered and clear the payment filter. Both totals should show ₹125,894,209.85 in order value and ₹29,697,472.88 in profit. Clear both slicers for the full amount. Refresh All after changing SalesDataTable. The original Dashboard and Analysis sheets show their own full-data calculations.
+On **Pivots**, the Order status and Payment method slicers filter both tables and their linked PivotCharts on that sheet. Select Delivered and clear the payment filter. Both totals should show ₹125,894,209.85 in order value and ₹29,697,472.88 in profit. Clear both slicers for the full amount. The written findings below the charts always describe all 10,000 orders. Refresh All after changing SalesDataTable. The original Dashboard and Analysis sheets show their own full-data calculations.
 
 | Delivered orders by fulfilment | Value (₹) |
 |---|---:|
