@@ -5,7 +5,8 @@
 -- SELECT picks the columns, and WHERE filters the rows.
 -- ORDER BY sorts the results. DESC puts the largest values first.
 
-USE sapphire_world;
+-- Select the schema containing the three World tables before running.
+-- For a local import named sapphire_world, run USE sapphire_world first.
 
 -- 1. Exploring countries and cities
 
@@ -167,7 +168,7 @@ FROM country
 LEFT JOIN countrylanguage
   ON country.Code = countrylanguage.CountryCode AND countrylanguage.IsOfficial = 'T'
 GROUP BY country.Code, country.Name
-ORDER BY OfficialLanguages DESC;
+ORDER BY OfficialLanguages DESC, country.Code;
 
 -- 5.4 Population summary for a selected continent
 DROP PROCEDURE IF EXISTS ContinentPopulationSummary;
@@ -221,12 +222,9 @@ WHERE CityID = 1
 ORDER BY AuditID DESC
 LIMIT 1;
 
--- 6.4 Show the population change history
+ROLLBACK;
+SELECT ID, Name, Population FROM city WHERE ID = 1;
+
+-- 6.4 Show the committed population change history
 SELECT * FROM city_population_audit
 ORDER BY ChangedAt, AuditID;
-ROLLBACK;
-
--- What I found in the sample data
--- Asia has the largest population, about 61% of the total.
--- China and India are the two most populated countries.
--- Mumbai is the most populated recorded city.
