@@ -12,6 +12,6 @@
 
 ## Repeating the analysis
 
-Open each notebook in Jupyter from its own folder with the data file beside it. Run the cells from top to bottom with pandas, NumPy, openpyxl, Matplotlib, SciPy and scikit-learn installed. The saved outputs include the charts and model comparisons.
+Open each notebook in Jupyter from its own folder with the data file beside it. Run the cells from top to bottom with pandas, NumPy, seaborn, openpyxl, Matplotlib, SciPy and scikit-learn installed. The saved outputs include the charts and model comparisons.
 
 The other three folders include the SQL results, expected dashboard values and steps for checking the Excel filters. The SQL project links to the sample database used for the tables.

@@ -2,7 +2,7 @@
 
 I used the [MySQL World sample dump](https://github.com/julianmorgan93/worlddbpracticeSQL/blob/a203cf2c1da133cad2170eb7021e2d9f13e1579f/create%20world%20db.sql) because this folder had only the analysis script. The sample has 239 country and territory rows, 4,079 cities and 984 language records. The figures describe that historical sample. They cannot be used as current population estimates.
 
-The tables below come from [Results.sql](Results.sql). I ran the four read-only queries in SQLite after importing the three tables from the linked dump. To repeat them in MySQL, import the dump into an empty database, select its world schema and run Results.sql. The longer MySQL script also contains routines and an audit trigger, which require MySQL 8 and a disposable schema with InnoDB tables.
+The tables below come from [Results.sql](Results.sql). I ran the four read-only queries in SQLite after importing the three tables from the linked dump. To repeat them in MySQL, import the dump into an empty database, select its world schema and run Results.sql. The original MySQL script uses the schema `sapphire_world`. It also contains routines and an audit trigger, which require MySQL 8 and a disposable schema with InnoDB tables.
 
 ## Population by continent
 
